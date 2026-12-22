@@ -29,7 +29,7 @@ Hydrometallurgist and process engineer working on battery recycling, critical ra
 
 ## Find me online
 
-- Website: [toklutimur.uk](https://toklutimur.uk)
+- Website: [toklutimur.uk](https://toklutimur.com)
 - GitHub: [@toklutimur](https://github.com/toklutimur)
 - Youtube: [@toklutimur](https://youtube.com/@toklutimur)
 
