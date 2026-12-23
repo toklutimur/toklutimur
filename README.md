@@ -1,4 +1,4 @@
-# Hi, I'm Fırat Tekmanlı 👋
+# Hi, I'm Fırat Tekmanlı, Toklutimur 👋
 
 Hydrometallurgist and process engineer working on battery recycling, critical raw materials, and electrochemical recovery — with a parallel focus on software, AI systems, and automation.
 
