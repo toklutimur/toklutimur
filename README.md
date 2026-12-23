@@ -5,7 +5,7 @@ Hydrometallurgist and process engineer working on battery recycling, critical ra
 ## What I work on
 
 - Battery recycling and hydrometallurgy: LFP, NMC, black mass, leaching, solvent extraction, and electrochemistry
-- AI-native design of experiments (DoE), response-surface methodology, and process optimization
+- Design of experiments (DoE), response-surface methodology, and process optimization
 - Personal AI systems, agent orchestration, and self-hosted infrastructure
 - Practical engineering tools and web applications
 
@@ -15,7 +15,7 @@ Hydrometallurgist and process engineer working on battery recycling, critical ra
 
 ## Selected work
 
-- **AI-native DoE/RSM engine** — building tools that make statistically rigorous experimental design and interpretation more accessible
+- **[Doemetry](https://github.com/toklutimur/doemetry)** — free, open-source Design of Experiments app for Windows, plus a Python library: plan experiments, fit models, find the best settings without writing code. [Download](https://github.com/toklutimur/doemetry/releases/latest) · [Video](https://youtu.be/VUbIBixK8X4)
 - **Personal AI workstation** — integrating local infrastructure, agent workflows, automation, and a knowledge base
 - **Engineering calculators** — browser-based tools for materials and metallurgical calculations
 - **Mon Amie Burger** — a restaurant ordering and menu web application
