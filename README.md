@@ -1,19 +1,22 @@
-# Hi, I'm Fırat Tekmanlı, Toklutimur 👋
+# I'm Fırat,
 
-Hydrometallurgist and process engineer working on battery recycling, critical raw materials, and electrochemical recovery — with a parallel focus on software, AI systems, and automation.
+You can get to know me from my personal-dev-webpage here: [toklutimur.com](https://toklutimur.com)
+
 
 ## What I work on
 
-- Battery recycling and hydrometallurgy: LFP, NMC, black mass, leaching, solvent extraction, and electrochemistry
+- Battery cathode active material synthesis and hydrometallurgy: LFP, NMC, black mass, leaching, solvent extraction, and electrochemistry
 - Design of experiments (DoE), response-surface methodology, and process optimization
 - Personal AI systems, agent orchestration, and self-hosted infrastructure
 - Practical engineering tools and web applications
+- Teaching advanced AI operations on Youtube: [@toklutimur](https://youtube.com/@toklutimur)
+- I also have another youtube channel [@techmannde](https://youtube.com/@techmannDe) me speaking German about AI and technology.
 
 ## Technical interests
 
 `Python` · `C++` · `Linux` · `Docker` · `Kotlin` · `Jetpack Compose` · `HTML/CSS/JavaScript` · `Git/GitHub`
 
-## Selected work
+## My code work
 
 - **[Doemetry](https://github.com/toklutimur/doemetry)** — free, open-source Design of Experiments app for Windows, plus a Python library: plan experiments, fit models, find the best settings without writing code. [Download](https://github.com/toklutimur/doemetry/releases/latest) · [Video](https://youtu.be/VUbIBixK8X4)
 - **Personal AI workstation** — integrating local infrastructure, agent workflows, automation, and a knowledge base
@@ -22,15 +25,15 @@ Hydrometallurgist and process engineer working on battery recycling, critical ra
 
 ## Background
 
-- Hydrometallurgist specializing in battery recycling and critical raw materials
+- Metallurgical and materials & Chemical engineering
 - Research experience spanning laboratory investigations and pilot-scale operations
-- Coding since high school, including engineering and metallurgical computation
-- Based in Clausthal-Zellerfeld, Germany
+- Coding since young enough, including engineering and metallurgical computation
+- Lives in Clausthal-Zellerfeld, Germany
 
 ## Find me online
 
 - Website: [toklutimur.com](https://toklutimur.com)
 - GitHub: [@toklutimur](https://github.com/toklutimur)
 - Youtube: [@toklutimur](https://youtube.com/@toklutimur)
-
-I enjoy building systems that connect scientific rigor with useful software.
+- Linkedin: [@tekmanli](https://www.linkedin.com/in/tekmanli)
+- Instagram: [@toklutimur](https://www.instagram.com/toklutimur)
